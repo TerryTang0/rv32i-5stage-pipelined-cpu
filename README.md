@@ -1,10 +1,10 @@
 # RV32I 5-Stage Pipelined CPU
 
-A 32-bit RISC-V (RV32I) 5-stage pipelined CPU designed and implemented using **Logisim**.
+A 32-bit RISC-V (RV32I) 5-stage pipelined CPU design using **Logisim**.
 
-The original Project 3 (CS61CPU) from UC Berkeley's CS61C course requires the implementation of a **2-stage pipelined CPU**. After completing the original design as part of my self-study, I independently extended it into a **5-stage pipelined architecture**, implementing additional data forwarding, hazard detection, and pipeline control logic.
+The original Project 3 from UC Berkeley's CS61C course contains the implementation of a **2-stage pipelined CPU**. After completing the original design as part of my self study, I independently expanded it into a **5-stage pipelined architecture**, implementing additional data forwarding, prevention of data and control hazards, and pipeline control logic.
 
-Original CS61C project: [CS61C -> Project 3](https://github.com/TerryTang0/cs61c-self-study/tree/main/proj3) (private repo).
+Original CS61C project: [CS61C -> Project 3](https://github.com/TerryTang0/cs61c-self-study/tree/main/proj3) (private repo)
 
 ## Architecture
 
